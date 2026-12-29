@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Noa Feinstein</title>
+<meta name="claude:search" content="Hebrew portfolio website for a designer who works in fashion and computer science. The opening shows an interactive sewing pattern of a circle skirt that is redrawn as you change waist, length and fullness. Below it are sections for works, about and contact. Pink, white, wine and red.">
+<meta name="description" content="תיק עבודות: עיצוב אופנה ומדעי המחשב">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="band top"><div class="in">
+  <nav aria-label="ראשי"><a href="#work-list">עבודות</a><a href="#about">אודות</a><a href="#contact">יצירת קשר</a></nav>
+  <div class="hero">
+    <div>
+      <h1 lang="en" dir="ltr" style="text-align:right">Noa Feinstein</h1>
+      <p class="lead">עיצוב אופנה ומדעי המחשב</p>
+      <div class="tool" role="group" aria-label="מידות החצאית">
+        <label for="waist">היקף מותניים <output id="waist-out" for="waist"></output><input id="waist" type="range" min="56" max="110" value="72"></label>
+        <label for="length">אורך <output id="length-out" for="length"></output><input id="length" type="range" min="35" max="100" value="62"></label>
+        <div class="seg">
+          <button type="button" data-full="1" aria-pressed="true">מעגל שלם</button>
+          <button type="button" data-full="0.5" aria-pressed="false">חצי מעגל</button>
+          <button type="button" data-full="0.25" aria-pressed="false">רבע מעגל</button>
+        </div>
+      </div>
+    </div>
+    <div>
+      <svg id="pattern" role="img" aria-label="גזרה של חצאית מעגלית על בד מקופל, מחושבת לפי המידות שנבחרו"></svg>
+      <p class="note" id="result" aria-live="polite"></p>
+    </div>
+  </div>
+</div></header>
+<main>
+  <section class="band" id="work-list"><div class="in">
+    <div class="head"><h2>עבודות</h2><div class="seg" id="filters"></div></div>
+    <div class="works" id="works"></div>
+  </div></section>
+  <section class="band about" id="about"><div class="in">
+    <h2>אודות</h2>
+    <div class="degrees">
+      <div><h3>עיצוב אופנה</h3><p>תואר ראשון, בצלאל</p></div>
+      <div><h3>מדעי המחשב</h3><p>תואר ראשון</p></div>
+    </div>
+    <p class="bio" id="bio"></p>
+  </div></section>
+</main>
+<footer class="band contact" id="contact"><div class="in">
+  <h2>יצירת קשר</h2>
+  <ul id="contact-list"></ul>
+  <p id="contact-empty">פרטי הקשר יתווספו כאן.</p>
+</div></footer>
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pattern.js"></script>
+</body>
+</html>
