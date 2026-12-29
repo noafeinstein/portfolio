@@ -1,0 +1,665 @@
+{
+ "about-me-01": {
+  "files": {
+   "580": "about-me-01.gif"
+  },
+  "h": 412,
+  "w": 580
+ },
+ "about-me-02": {
+  "files": {
+   "742": "about-me-02-742.webp"
+  },
+  "h": 850,
+  "w": 742
+ },
+ "deconstrucrion-01": {
+  "files": {
+   "842": "deconstrucrion-01-842.webp"
+  },
+  "h": 1134,
+  "w": 842
+ },
+ "deconstrucrion-02": {
+  "files": {
+   "838": "deconstrucrion-02-838.webp"
+  },
+  "h": 1116,
+  "w": 838
+ },
+ "deconstrucrion-03": {
+  "files": {
+   "836": "deconstrucrion-03-836.webp"
+  },
+  "h": 1116,
+  "w": 836
+ },
+ "deconstrucrion-cover": {
+  "files": {
+   "842": "deconstrucrion-cover-842.webp"
+  },
+  "h": 842,
+  "w": 842
+ },
+ "denim-01": {
+  "files": {
+   "732": "denim-01-732.webp"
+  },
+  "h": 1100,
+  "w": 732
+ },
+ "denim-02": {
+  "files": {
+   "728": "denim-02-728.webp"
+  },
+  "h": 1104,
+  "w": 728
+ },
+ "denim-03": {
+  "files": {
+   "734": "denim-03-734.webp"
+  },
+  "h": 1112,
+  "w": 734
+ },
+ "denim-04": {
+  "files": {
+   "1600": "denim-04-1600.webp",
+   "1890": "denim-04-1890.webp",
+   "800": "denim-04-800.webp"
+  },
+  "h": 898,
+  "w": 1890
+ },
+ "denim-05": {
+  "files": {
+   "1774": "denim-05-1774.webp",
+   "800": "denim-05-800.webp"
+  },
+  "h": 676,
+  "w": 1774
+ },
+ "denim-06": {
+  "files": {
+   "1600": "denim-06-1600.webp",
+   "1790": "denim-06-1790.webp",
+   "800": "denim-06-800.webp"
+  },
+  "h": 984,
+  "w": 1790
+ },
+ "denim-07": {
+  "files": {
+   "1208": "denim-07-1208.webp",
+   "800": "denim-07-800.webp"
+  },
+  "h": 942,
+  "w": 1208
+ },
+ "denim-cover": {
+  "files": {
+   "732": "denim-cover-732.webp"
+  },
+  "h": 732,
+  "w": 732
+ },
+ "digitalcraft-01": {
+  "files": {
+   "1600": "digitalcraft-01-1600.webp",
+   "2560": "digitalcraft-01-2560.webp",
+   "3840": "digitalcraft-01-3840.webp",
+   "800": "digitalcraft-01-800.webp"
+  },
+  "h": 7080,
+  "w": 4787
+ },
+ "digitalcraft-02": {
+  "files": {
+   "1536": "digitalcraft-02-1536.webp",
+   "800": "digitalcraft-02-800.webp"
+  },
+  "h": 2048,
+  "w": 1536
+ },
+ "digitalcraft-03": {
+  "files": {
+   "1600": "digitalcraft-03-1600.webp",
+   "1920": "digitalcraft-03-1920.webp",
+   "800": "digitalcraft-03-800.webp"
+  },
+  "h": 1097,
+  "w": 1920
+ },
+ "digitalcraft-04": {
+  "files": {
+   "1600": "digitalcraft-04-1600.webp",
+   "1920": "digitalcraft-04-1920.webp",
+   "800": "digitalcraft-04-800.webp"
+  },
+  "h": 932,
+  "w": 1920
+ },
+ "digitalcraft-05": {
+  "files": {
+   "1600": "digitalcraft-05-1600.webp",
+   "1902": "digitalcraft-05-1902.webp",
+   "800": "digitalcraft-05-800.webp"
+  },
+  "h": 884,
+  "w": 1902
+ },
+ "digitalcraft-06": {
+  "files": {
+   "1180": "digitalcraft-06-1180.webp",
+   "800": "digitalcraft-06-800.webp"
+  },
+  "h": 928,
+  "w": 1180
+ },
+ "digitalcraft-07": {
+  "files": {
+   "1374": "digitalcraft-07-1374.webp",
+   "800": "digitalcraft-07-800.webp"
+  },
+  "h": 1030,
+  "w": 1374
+ },
+ "digitalcraft-08": {
+  "files": {
+   "1308": "digitalcraft-08-1308.webp",
+   "800": "digitalcraft-08-800.webp"
+  },
+  "h": 978,
+  "w": 1308
+ },
+ "digitalcraft-09": {
+  "files": {
+   "1376": "digitalcraft-09-1376.webp",
+   "800": "digitalcraft-09-800.webp"
+  },
+  "h": 1036,
+  "w": 1376
+ },
+ "digitalcraft-10": {
+  "files": {
+   "1600": "digitalcraft-10-1600.webp",
+   "1828": "digitalcraft-10-1828.webp",
+   "800": "digitalcraft-10-800.webp"
+  },
+  "h": 1032,
+  "w": 1828
+ },
+ "digitalcraft-11": {
+  "files": {
+   "1600": "digitalcraft-11-1600.webp",
+   "2507": "digitalcraft-11-2507.webp",
+   "800": "digitalcraft-11-800.webp"
+  },
+  "h": 3760,
+  "w": 2507
+ },
+ "digitalcraft-12": {
+  "files": {
+   "1600": "digitalcraft-12-1600.webp",
+   "2560": "digitalcraft-12-2560.webp",
+   "3024": "digitalcraft-12-3024.webp",
+   "800": "digitalcraft-12-800.webp"
+  },
+  "h": 4032,
+  "w": 3024
+ },
+ "digitalcraft-13": {
+  "files": {
+   "1600": "digitalcraft-13-1600.webp",
+   "2162": "digitalcraft-13-2162.webp",
+   "800": "digitalcraft-13-800.webp"
+  },
+  "h": 1128,
+  "w": 2162
+ },
+ "digitalcraft-14": {
+  "files": {
+   "1028": "digitalcraft-14-1028.webp",
+   "800": "digitalcraft-14-800.webp"
+  },
+  "h": 812,
+  "w": 1028
+ },
+ "digitalcraft-15": {
+  "files": {
+   "560": "digitalcraft-15-560.webp"
+  },
+  "h": 844,
+  "w": 560
+ },
+ "digitalcraft-16": {
+  "files": {
+   "590": "digitalcraft-16-590.webp"
+  },
+  "h": 990,
+  "w": 590
+ },
+ "digitalcraft-cover": {
+  "files": {
+   "1600": "digitalcraft-cover-1600.webp",
+   "2560": "digitalcraft-cover-2560.webp",
+   "3840": "digitalcraft-cover-3840.webp",
+   "800": "digitalcraft-cover-800.webp"
+  },
+  "h": 4787,
+  "w": 4787
+ },
+ "dressed-for-the-stage-01": {
+  "files": {
+   "1600": "dressed-for-the-stage-01-1600.webp",
+   "2560": "dressed-for-the-stage-01-2560.webp",
+   "3024": "dressed-for-the-stage-01-3024.webp",
+   "800": "dressed-for-the-stage-01-800.webp"
+  },
+  "h": 4032,
+  "w": 3024
+ },
+ "dressed-for-the-stage-02": {
+  "files": {
+   "1600": "dressed-for-the-stage-02-1600.webp",
+   "2560": "dressed-for-the-stage-02-2560.webp",
+   "3024": "dressed-for-the-stage-02-3024.webp",
+   "800": "dressed-for-the-stage-02-800.webp"
+  },
+  "h": 4032,
+  "w": 3024
+ },
+ "dressed-for-the-stage-03": {
+  "files": {
+   "1600": "dressed-for-the-stage-03-1600.webp",
+   "2560": "dressed-for-the-stage-03-2560.webp",
+   "3024": "dressed-for-the-stage-03-3024.webp",
+   "800": "dressed-for-the-stage-03-800.webp"
+  },
+  "h": 4032,
+  "w": 3024
+ },
+ "dressed-for-the-stage-04": {
+  "files": {
+   "1600": "dressed-for-the-stage-04-1600.webp",
+   "1920": "dressed-for-the-stage-04-1920.webp",
+   "800": "dressed-for-the-stage-04-800.webp"
+  },
+  "h": 2560,
+  "w": 1920
+ },
+ "dressed-for-the-stage-05": {
+  "files": {
+   "1600": "dressed-for-the-stage-05-1600.webp",
+   "1920": "dressed-for-the-stage-05-1920.webp",
+   "800": "dressed-for-the-stage-05-800.webp"
+  },
+  "h": 2560,
+  "w": 1920
+ },
+ "dressed-for-the-stage-06": {
+  "files": {
+   "1600": "dressed-for-the-stage-06-1600.webp",
+   "1920": "dressed-for-the-stage-06-1920.webp",
+   "800": "dressed-for-the-stage-06-800.webp"
+  },
+  "h": 2560,
+  "w": 1920
+ },
+ "dressed-for-the-stage-cover": {
+  "files": {
+   "1600": "dressed-for-the-stage-cover-1600.webp",
+   "2682": "dressed-for-the-stage-cover-2682.webp",
+   "800": "dressed-for-the-stage-cover-800.webp"
+  },
+  "h": 2682,
+  "w": 2682
+ },
+ "freeform-01": {
+  "files": {
+   "838": "freeform-01-838.webp"
+  },
+  "h": 1258,
+  "w": 838
+ },
+ "freeform-02": {
+  "files": {
+   "856": "freeform-02-856.webp"
+  },
+  "h": 1294,
+  "w": 856
+ },
+ "freeform-03": {
+  "files": {
+   "838": "freeform-03-838.webp"
+  },
+  "h": 1252,
+  "w": 838
+ },
+ "freeform-04": {
+  "files": {
+   "856": "freeform-04-856.webp"
+  },
+  "h": 1288,
+  "w": 856
+ },
+ "freeform-cover": {
+  "files": {
+   "838": "freeform-cover-838.webp"
+  },
+  "h": 838,
+  "w": 838
+ },
+ "i-am-the-secretary-01": {
+  "files": {
+   "1600": "i-am-the-secretary-01-1600.webp",
+   "2560": "i-am-the-secretary-01-2560.webp",
+   "3840": "i-am-the-secretary-01-3840.webp",
+   "800": "i-am-the-secretary-01-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-02": {
+  "files": {
+   "1600": "i-am-the-secretary-02-1600.webp",
+   "2560": "i-am-the-secretary-02-2560.webp",
+   "3840": "i-am-the-secretary-02-3840.webp",
+   "800": "i-am-the-secretary-02-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-03": {
+  "files": {
+   "1600": "i-am-the-secretary-03-1600.webp",
+   "2560": "i-am-the-secretary-03-2560.webp",
+   "3840": "i-am-the-secretary-03-3840.webp",
+   "800": "i-am-the-secretary-03-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-04": {
+  "files": {
+   "1600": "i-am-the-secretary-04-1600.webp",
+   "2560": "i-am-the-secretary-04-2560.webp",
+   "3840": "i-am-the-secretary-04-3840.webp",
+   "800": "i-am-the-secretary-04-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-05": {
+  "files": {
+   "1600": "i-am-the-secretary-05-1600.webp",
+   "2560": "i-am-the-secretary-05-2560.webp",
+   "3840": "i-am-the-secretary-05-3840.webp",
+   "800": "i-am-the-secretary-05-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-06": {
+  "files": {
+   "1600": "i-am-the-secretary-06-1600.webp",
+   "2560": "i-am-the-secretary-06-2560.webp",
+   "3840": "i-am-the-secretary-06-3840.webp",
+   "800": "i-am-the-secretary-06-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-07": {
+  "files": {
+   "1600": "i-am-the-secretary-07-1600.webp",
+   "2560": "i-am-the-secretary-07-2560.webp",
+   "3840": "i-am-the-secretary-07-3840.webp",
+   "800": "i-am-the-secretary-07-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "i-am-the-secretary-08": {
+  "files": {
+   "1600": "i-am-the-secretary-08-1600.webp",
+   "2560": "i-am-the-secretary-08-2560.webp",
+   "3840": "i-am-the-secretary-08-3840.webp",
+   "800": "i-am-the-secretary-08-800.webp"
+  },
+  "h": 8098,
+  "w": 5401
+ },
+ "i-am-the-secretary-cover": {
+  "files": {
+   "1600": "i-am-the-secretary-cover-1600.webp",
+   "2560": "i-am-the-secretary-cover-2560.webp",
+   "3840": "i-am-the-secretary-cover-3840.webp",
+   "800": "i-am-the-secretary-cover-800.webp"
+  },
+  "h": 5464,
+  "w": 5464
+ },
+ "knitting-01": {
+  "files": {
+   "1600": "knitting-01-1600.webp",
+   "1936": "knitting-01-1936.webp",
+   "800": "knitting-01-800.webp"
+  },
+  "h": 860,
+  "w": 1936
+ },
+ "knitting-02": {
+  "files": {
+   "1600": "knitting-02-1600.webp",
+   "1876": "knitting-02-1876.webp",
+   "800": "knitting-02-800.webp"
+  },
+  "h": 866,
+  "w": 1876
+ },
+ "knitting-03": {
+  "files": {
+   "1666": "knitting-03-1666.webp",
+   "800": "knitting-03-800.webp"
+  },
+  "h": 1082,
+  "w": 1666
+ },
+ "knitting-04": {
+  "files": {
+   "1730": "knitting-04-1730.webp",
+   "800": "knitting-04-800.webp"
+  },
+  "h": 1066,
+  "w": 1730
+ },
+ "knitting-cover": {
+  "files": {
+   "860": "knitting-cover-860.webp"
+  },
+  "h": 860,
+  "w": 860
+ },
+ "personal-project-01": {
+  "files": {
+   "1600": "personal-project-01-1600.webp",
+   "2560": "personal-project-01-2560.webp",
+   "3024": "personal-project-01-3024.webp",
+   "800": "personal-project-01-800.webp"
+  },
+  "h": 4032,
+  "w": 3024
+ },
+ "personal-project-02": {
+  "files": {
+   "1600": "personal-project-02-1600.webp",
+   "2560": "personal-project-02-2560.webp",
+   "3024": "personal-project-02-3024.webp",
+   "800": "personal-project-02-800.webp"
+  },
+  "h": 4032,
+  "w": 3024
+ },
+ "personal-project-03": {
+  "files": {
+   "1600": "personal-project-03-1600.webp",
+   "1920": "personal-project-03-1920.webp",
+   "800": "personal-project-03-800.webp"
+  },
+  "h": 2560,
+  "w": 1920
+ },
+ "personal-project-04": {
+  "files": {
+   "1600": "personal-project-04-1600.webp",
+   "2560": "personal-project-04-2560.webp",
+   "3840": "personal-project-04-3840.webp",
+   "800": "personal-project-04-800.webp"
+  },
+  "h": 2880,
+  "w": 3840
+ },
+ "personal-project-05": {
+  "files": {
+   "1600": "personal-project-05-1600.webp",
+   "1920": "personal-project-05-1920.webp",
+   "800": "personal-project-05-800.webp"
+  },
+  "h": 2995,
+  "w": 1920
+ },
+ "personal-project-06": {
+  "files": {
+   "1600": "personal-project-06-1600.webp",
+   "1920": "personal-project-06-1920.webp",
+   "800": "personal-project-06-800.webp"
+  },
+  "h": 1078,
+  "w": 1920
+ },
+ "personal-project-07": {
+  "files": {
+   "1600": "personal-project-07-1600.webp",
+   "1920": "personal-project-07-1920.webp",
+   "800": "personal-project-07-800.webp"
+  },
+  "h": 1087,
+  "w": 1920
+ },
+ "personal-project-08": {
+  "files": {
+   "1604": "personal-project-08-1604.webp",
+   "800": "personal-project-08-800.webp"
+  },
+  "h": 1006,
+  "w": 1604
+ },
+ "personal-project-cover": {
+  "files": {
+   "1600": "personal-project-cover-1600.webp",
+   "2560": "personal-project-cover-2560.webp",
+   "3024": "personal-project-cover-3024.webp",
+   "800": "personal-project-cover-800.webp"
+  },
+  "h": 3024,
+  "w": 3024
+ },
+ "tailoredmade-01": {
+  "files": {
+   "854": "tailoredmade-01-854.webp"
+  },
+  "h": 1280,
+  "w": 854
+ },
+ "tailoredmade-02": {
+  "files": {
+   "1600": "tailoredmade-02-1600.webp",
+   "2560": "tailoredmade-02-2560.webp",
+   "3840": "tailoredmade-02-3840.webp",
+   "800": "tailoredmade-02-800.webp"
+  },
+  "h": 7744,
+  "w": 5165
+ },
+ "tailoredmade-03": {
+  "files": {
+   "1600": "tailoredmade-03-1600.webp",
+   "2560": "tailoredmade-03-2560.webp",
+   "3840": "tailoredmade-03-3840.webp",
+   "800": "tailoredmade-03-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "tailoredmade-04": {
+  "files": {
+   "1600": "tailoredmade-04-1600.webp",
+   "2560": "tailoredmade-04-2560.webp",
+   "3840": "tailoredmade-04-3840.webp",
+   "800": "tailoredmade-04-800.webp"
+  },
+  "h": 8192,
+  "w": 5464
+ },
+ "tailoredmade-05": {
+  "files": {
+   "1640": "tailoredmade-05-1640.webp",
+   "800": "tailoredmade-05-800.webp"
+  },
+  "h": 1086,
+  "w": 1640
+ },
+ "tailoredmade-06": {
+  "files": {
+   "800": "tailoredmade-06-800.webp",
+   "992": "tailoredmade-06-992.webp"
+  },
+  "h": 1026,
+  "w": 992
+ },
+ "tailoredmade-07": {
+  "files": {
+   "1600": "tailoredmade-07-1600.webp",
+   "1904": "tailoredmade-07-1904.webp",
+   "800": "tailoredmade-07-800.webp"
+  },
+  "h": 1092,
+  "w": 1904
+ },
+ "tailoredmade-cover": {
+  "files": {
+   "854": "tailoredmade-cover-854.webp"
+  },
+  "h": 854,
+  "w": 854
+ },
+ "tzerofim-01": {
+  "files": {
+   "860": "tzerofim-01-860.webp"
+  },
+  "h": 1290,
+  "w": 860
+ },
+ "tzerofim-02": {
+  "files": {
+   "862": "tzerofim-02-862.webp"
+  },
+  "h": 1294,
+  "w": 862
+ },
+ "tzerofim-03": {
+  "files": {
+   "860": "tzerofim-03-860.webp"
+  },
+  "h": 1306,
+  "w": 860
+ },
+ "tzerofim-cover": {
+  "files": {
+   "860": "tzerofim-cover-860.webp"
+  },
+  "h": 860,
+  "w": 860
+ }
+}

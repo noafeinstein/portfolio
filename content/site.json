@@ -1,0 +1,866 @@
+{
+  "name": "Noa Feinstein",
+  "home": "i-am-the-secretary",
+  "pages": [
+    {
+      "slug": "about-me",
+      "nav": "About me",
+      "title": "About me",
+      "type": "page",
+      "modules": [
+        {
+          "type": "image",
+          "image": "about-me-01",
+          "maxWidth": 580
+        },
+        {
+          "type": "text",
+          "html": "<div class=\"left\">A designer and developer exploring the intersection of art, technology, and storytelling.<br/>With a bachelor in Computer Science and current studies in Fashion Design &amp; Jewelry,<br/>I show the beauty in blending logic with imagination, structure with emotion.</div><div class=\"left\"><div class=\"left\">love capturing the geometric shapes hiding in everyday life — arches, latitude and longitude — anything with symmetry (or the lack of it). I’m always on the move, traveling when I can, seeing what beauty the world wants to casually drop in front of me that day. </div><div class=\"left\">My work is driven by curiosity, shaped by culture, and occasionally fueled by too much coffee.</div></div>"
+        },
+        {
+          "type": "image",
+          "image": "about-me-02",
+          "maxWidth": 742,
+          "width": "50%"
+        }
+      ]
+    },
+    {
+      "slug": "work",
+      "nav": "Works",
+      "title": "Works",
+      "type": "gallery",
+      "covers": [
+        {
+          "slug": "i-am-the-secretary",
+          "image": "i-am-the-secretary-cover",
+          "date": "2026",
+          "title": "I am the Secretary"
+        },
+        {
+          "slug": "personal-project",
+          "image": "personal-project-cover",
+          "date": "2025",
+          "title": "PERSONAL PROJECT"
+        },
+        {
+          "slug": "dressed-for-the-stage",
+          "image": "dressed-for-the-stage-cover",
+          "date": "2025",
+          "title": "DRESSED FOR THE STAGE"
+        },
+        {
+          "slug": "t-a-i-l-o-r-e-d-m-a-d-e",
+          "image": "tailoredmade-cover",
+          "date": "2025",
+          "title": "TAILORED MADE"
+        },
+        {
+          "slug": "d-i-g-i-t-a-l-c-r-a-f-t",
+          "image": "digitalcraft-cover",
+          "date": "2025",
+          "title": "DIGITAL CRAFT"
+        },
+        {
+          "slug": "k-n-i-t-t-i-n-g",
+          "image": "knitting-cover",
+          "date": "2024",
+          "title": "KNITTING"
+        },
+        {
+          "slug": "d-e-n-i-m",
+          "image": "denim-cover",
+          "date": "2024",
+          "title": "DENIM"
+        },
+        {
+          "slug": "d-e-c-o-n-s-t-r-u-c-r-i-o-n",
+          "image": "deconstrucrion-cover",
+          "date": "2023",
+          "title": "de CONSTRUCRION"
+        },
+        {
+          "slug": "f-r-e-e-f-o-r-m",
+          "image": "freeform-cover",
+          "date": "2024",
+          "title": "FREE FORM"
+        },
+        {
+          "slug": "t-z-e-r-o-f-i-m",
+          "image": "tzerofim-cover",
+          "date": "2024",
+          "title": "TZEROFIM"
+        }
+      ]
+    },
+    {
+      "slug": "i-am-the-secretary",
+      "nav": "I am the Secretary",
+      "title": "I am the Secretary",
+      "type": "project",
+      "modules": [
+        {
+          "type": "video",
+          "video": "i-am-the-secretary-video-1",
+          "maxWidth": 1920,
+          "width": "90%"
+        },
+        {
+          "type": "text",
+          "html": "<div>Video: Rotem Shadur [<a href=\"https://rotwem.github.io/portfolio/\">link</a>]     |    Music: Namma Bengal {<a href=\"https://www.instagram.com/naamabengal/\">link</a>]<br/><br/>“I Am the Secretary” explores the secretary as a charged feminine figure: orderly, charming, seemingly obedient, yet carrying within her desires for freedom and resistance. The work begins with a small childhood memory, where the rules of the game are exposed through a role assigned to a girl from the outside: the secretary. Beneath the polished order, small cracks appear–childish gestures that make room for an identity formed between the rules and what remains unsaid. The project draws inspiration from women’s tailored suits, office accessories, and the monotony of the workplace. Rich, colorful fabrics, fitted silhouettes, transparencies, exposed skin, and zippers create areas of tension and attention. The collection is accompanied by shoes inspired by the paper clip: a small, polite object in which a smart and complex mechanism operates. The collection gives form to the moment in which the figure stops performing the role written for her, and begins to write herself anew.</div><div><br/></div><div>Supervisor: Sharon Daube</div><div><br/></div><div><br/></div><div>Materials: wool, cotton, leather, stainless steel, resin, plastic</div><div>Techniques: pattern development, sewing, 3D modeling, and 3D printing</div><div><br/></div><div><br/></div><div>Photographer: Nadav Yhalomi</div><div>Models: Hila. Uri, Tzlil, Daria, Ayelet amd Dani</div>"
+        },
+        {
+          "type": "image",
+          "image": "i-am-the-secretary-01",
+          "maxWidth": 3840,
+          "width": "70%"
+        },
+        {
+          "type": "image",
+          "image": "i-am-the-secretary-02",
+          "maxWidth": 3840,
+          "width": "70%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "i-am-the-secretary-03",
+                  "maxWidth": 3840,
+                  "width": "90%"
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "i-am-the-secretary-04",
+                  "maxWidth": 3840,
+                  "width": "90%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": "i-am-the-secretary-05",
+          "maxWidth": 3840,
+          "width": "70%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "i-am-the-secretary-06",
+                  "maxWidth": 3840,
+                  "width": "90%"
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "i-am-the-secretary-07",
+                  "maxWidth": 3840,
+                  "width": "90%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": "i-am-the-secretary-08",
+          "maxWidth": 3840,
+          "width": "70%"
+        }
+      ]
+    },
+    {
+      "slug": "personal-project",
+      "nav": "PERSONAL PROJECT",
+      "title": "PERSONAL PROJECT",
+      "type": "project",
+      "modules": [
+        {
+          "type": "text",
+          "html": "<div class=\"left\">This project is an exploration of my inner landscape - a call to an abstract, boundless world, free from definitions and constraints. It seeks to create a space where familiar elements from the physical world dissolve into new, fluid interpretations. Inspired by fragmented, skeletal structures that give birth to form, the work weaves between presence and absence, solid and void.</div><div class=\"left\">Through this process, I examine notions of exposed femininity - not necessarily sexual, but vulnerable, raw, and open to interpretation. The project invites the viewer to step into an undefined realm, where personal identity merges with collective experience, and where the boundaries between body, space, and emotion quietly blur<br/></div><div class=\"left\"><div class=\"left\">The materials play an essential role in shaping this vision: the bodysuits are made of nylon, the jackets from PVC, and the shoes and bags are constructed using laser-cut Perspex panels assembled onto threaded steel rods, combined with 3D-printed components.<br/></div></div>"
+        },
+        {
+          "type": "image",
+          "image": "personal-project-01",
+          "maxWidth": 1920,
+          "width": "80%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "video",
+                  "video": "personal-project-video-1",
+                  "maxWidth": 720,
+                  "width": "85%"
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "video",
+                  "video": "personal-project-video-2",
+                  "maxWidth": 720,
+                  "width": "85%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": "personal-project-02",
+          "maxWidth": 1920,
+          "width": "80%"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "image": "personal-project-03"
+            },
+            {
+              "image": "personal-project-04"
+            },
+            {
+              "image": "personal-project-05"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "grid",
+                  "items": [
+                    {
+                      "image": "personal-project-06"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "grid",
+                  "items": [
+                    {
+                      "image": "personal-project-07"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "image": "personal-project-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dressed-for-the-stage",
+      "nav": "DRESSED FOR THE STAGE",
+      "title": "DRESSED FOR THE STAGE",
+      "type": "project",
+      "modules": [
+        {
+          "type": "text",
+          "html": "<div class=\"left\">As part of the \"Dressed for the Stage\" course, we styled the singer Tamir Greenberg. I chose to incorporate formal visual elements inspired by the worlds of classic jazz, orchestra conductors, and symbols of Judaism and holiness.<br/>The outfit includes a denim jacket and pants, a lace shirt, and a silver ring set with a stone.<br/></div>"
+        },
+        {
+          "type": "image",
+          "image": "dressed-for-the-stage-01",
+          "maxWidth": 1920,
+          "width": "59%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "dressed-for-the-stage-02",
+                  "maxWidth": 1920,
+                  "width": "85%"
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "dressed-for-the-stage-03",
+                  "maxWidth": 1920,
+                  "width": "85%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "video",
+                  "video": "dressed-for-the-stage-video-1",
+                  "maxWidth": 1080,
+                  "width": "85%"
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "video",
+                  "video": "dressed-for-the-stage-video-2",
+                  "maxWidth": 1080,
+                  "width": "85%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "image": "dressed-for-the-stage-04"
+            },
+            {
+              "image": "dressed-for-the-stage-05"
+            },
+            {
+              "image": "dressed-for-the-stage-06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "t-a-i-l-o-r-e-d-m-a-d-e",
+      "nav": "TAILORED MADE",
+      "title": "TAILORED MADE",
+      "type": "project",
+      "modules": [
+        {
+          "type": "image",
+          "image": "tailoredmade-01",
+          "maxWidth": 854,
+          "width": "60%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 0.9999,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "tailoredmade-02",
+                  "maxWidth": 3840
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "tailoredmade-03",
+                  "maxWidth": 3840
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": "tailoredmade-04",
+          "maxWidth": 3840,
+          "width": "60%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "tailoredmade-05",
+                  "maxWidth": 1640
+                }
+              ]
+            },
+            {
+              "flex": 0.8868,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "tailoredmade-06",
+                  "maxWidth": 992
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": "tailoredmade-07",
+          "maxWidth": 1904
+        }
+      ]
+    },
+    {
+      "slug": "d-i-g-i-t-a-l-c-r-a-f-t",
+      "nav": "DIGITAL CRAFT",
+      "title": "DIGITAL CRAFT",
+      "type": "project",
+      "modules": [
+        {
+          "type": "text",
+          "html": "<div class=\"left\"><strong>“An Archaeological Find from the Future”</strong></div><div class=\"left\"><br/>This project explores our perception of time — linear, always advancing, unstoppable. But is that truly the case? Like an ant walking in a spiral, believing it moves in a straight line, we too may be trapped within our own dimensional understanding. What if what we call progress is simply circular motion? And what if reality could be felt, not just seen — understood not by logic, but by intuition? In the midst of an age defined by uncertainty, where every cause has an effect and every event leaves a trace, an archaeological artifact from the future is unearthed — a clue to a different sense of time. Perhaps a world not yet born, or one that has always been here, quietly waiting for us to see it differently.</div>"
+        },
+        {
+          "type": "video",
+          "video": "digitalcraft-video-1",
+          "maxWidth": 1080,
+          "width": "65%"
+        },
+        {
+          "type": "image",
+          "image": "digitalcraft-01",
+          "maxWidth": 3840,
+          "width": "65%"
+        },
+        {
+          "type": "image",
+          "image": "digitalcraft-02",
+          "maxWidth": 1536
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "image": "digitalcraft-03"
+            },
+            {
+              "image": "digitalcraft-04"
+            },
+            {
+              "image": "digitalcraft-05"
+            },
+            {
+              "image": "digitalcraft-06"
+            },
+            {
+              "image": "digitalcraft-07"
+            },
+            {
+              "image": "digitalcraft-08"
+            },
+            {
+              "image": "digitalcraft-09"
+            },
+            {
+              "image": "digitalcraft-10"
+            }
+          ],
+          "rows": [
+            2,
+            3,
+            3
+          ],
+          "mobileRows": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "type": "text",
+          "html": "<div><div class=\"left\"><strong>The New Hand</strong></div><div class=\"left\">A proposal for a new way to hold a handbag. The goal is to make the hand an integral part of the design. The hand is like a prestigious set stone - the ohm position reflects the status of the person holding it.</div></div>"
+        },
+        {
+          "type": "image",
+          "image": "digitalcraft-11",
+          "maxWidth": 1920,
+          "width": "65%"
+        },
+        {
+          "type": "image",
+          "image": "digitalcraft-12",
+          "maxWidth": 1920
+        },
+        {
+          "type": "image",
+          "image": "digitalcraft-13",
+          "maxWidth": 1920
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "digitalcraft-14",
+                  "maxWidth": 1028
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "grid",
+                  "items": [
+                    {
+                      "image": "digitalcraft-15"
+                    },
+                    {
+                      "image": "digitalcraft-16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "k-n-i-t-t-i-n-g",
+      "nav": "KNITTING",
+      "title": "KNITTING",
+      "type": "project",
+      "modules": [
+        {
+          "type": "text",
+          "html": "<div class=\"left\">My project explores arches and domes in Jerusalem, where every ruling power has left an architectural legacy, all featuring circular forms. The dome I created is inspired by the Shrine of the Book, an avant-garde structure that holds the ancient secrets of various cultures and religions. My work delves into the tension between modern ideals and traditional techniques, crafted using age-old methods like weaving and knitting.</div><div class=\"left\">Through this, I seek to reflect the current state of Israeli society—the struggle between tradition and modernity, the hope to inner light within us, and the constant effort to hold together this fragile structure.</div>"
+        },
+        {
+          "type": "image",
+          "image": "knitting-01",
+          "maxWidth": 1920
+        },
+        {
+          "type": "image",
+          "image": "knitting-02",
+          "maxWidth": 1876
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 0.9488,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "knitting-03",
+                  "maxWidth": 1666
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "knitting-04",
+                  "maxWidth": 1730
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "d-e-n-i-m",
+      "nav": "DENIM",
+      "title": "DENIM",
+      "type": "project",
+      "modules": [
+        {
+          "type": "text",
+          "html": "<div class=\"left\">The entire piece is crafted from 100% recycled denim, inspired by the artist Nahoko Kojima, who creates large-scale sculptures using paper-cut techniques. To replicate her method, I employed laser cutting. Through this art form, I wanted to convey the emotions I've been feeling since October 7th.</div><div class=\"left\">In my work, I used the topography of the Gaza border settlements to create the pattern of a dress. With laser cuts, iron rods, and adhesive, I built the structure. The piece symbolizes the collapse, the scarred land, and the immense void that has opened within us. It also serves as a tribute to the young people who danced and will never return, and to the utopian world they were part of, just moments before the disaster.</div>"
+        },
+        {
+          "type": "image",
+          "image": "denim-01",
+          "maxWidth": 732,
+          "width": "65%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 0.999,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "denim-02",
+                  "maxWidth": 728
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "denim-03",
+                  "maxWidth": 734
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "video": "denim-video-1",
+          "maxWidth": 1080,
+          "width": "60%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 0.802,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "denim-04",
+                  "maxWidth": 1890
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "denim-05",
+                  "maxWidth": 1774
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "denim-06",
+                  "maxWidth": 1790
+                }
+              ]
+            },
+            {
+              "flex": 0.7055,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "denim-07",
+                  "maxWidth": 1200
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "d-e-c-o-n-s-t-r-u-c-r-i-o-n",
+      "nav": "de CONSTRUCRION",
+      "title": "de CONSTRUCRION",
+      "type": "project",
+      "modules": [
+        {
+          "type": "image",
+          "image": "deconstrucrion-01",
+          "maxWidth": 842
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "deconstrucrion-02",
+                  "maxWidth": 838
+                }
+              ]
+            },
+            {
+              "flex": 0.9976,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "deconstrucrion-03",
+                  "maxWidth": 836
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "f-r-e-e-f-o-r-m",
+      "nav": "FREE FORM",
+      "title": "FREE FORM",
+      "type": "project",
+      "modules": [
+        {
+          "type": "image",
+          "image": "freeform-01",
+          "maxWidth": 838,
+          "width": "65%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 0.9883,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "freeform-02",
+                  "maxWidth": 856
+                }
+              ]
+            },
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "freeform-03",
+                  "maxWidth": 838
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "image": "freeform-04",
+          "maxWidth": 856,
+          "width": "65%"
+        },
+        {
+          "type": "video",
+          "video": "freeform-video-1",
+          "maxWidth": 576
+        }
+      ]
+    },
+    {
+      "slug": "t-z-e-r-o-f-i-m",
+      "nav": "TZEROFIM",
+      "title": "TZEROFIM",
+      "type": "project",
+      "modules": [
+        {
+          "type": "text",
+          "html": "<div class=\"left\">A brass neck-piece composed of square links and hinge-like connectors. The connectors provide two degrees of freedom between the links, allowing the jewelry to be worn in various ways. The design highlights the tension between precision and fluidity, between the deliberate and the spontaneous.</div>"
+        },
+        {
+          "type": "image",
+          "image": "tzerofim-01",
+          "maxWidth": 860,
+          "width": "48%"
+        },
+        {
+          "type": "row",
+          "columns": [
+            {
+              "flex": 1.0,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "tzerofim-02",
+                  "maxWidth": 862
+                }
+              ]
+            },
+            {
+              "flex": 0.9885,
+              "modules": [
+                {
+                  "type": "image",
+                  "image": "tzerofim-03",
+                  "maxWidth": 860
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "nav": "Contact",
+      "title": "Contact",
+      "type": "page",
+      "modules": [
+        {
+          "type": "form"
+        }
+      ]
+    }
+  ]
+}

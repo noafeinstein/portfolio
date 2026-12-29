@@ -1,61 +1,61 @@
 {
-  // Builds elements with textContent, so content is never parsed as HTML.
-  const el = (tag, props = {}, ...kids) => {
-    const n = Object.assign(document.createElement(tag), props);
-    n.append(...kids.filter(Boolean));
-    return n;
+  // Mobile menu
+  const menu = document.querySelector('.menu');
+  const toggle = open => {
+    document.documentElement.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
   };
-  const $ = id => document.getElementById(id);
+  menu.addEventListener('click', () => toggle(menu.getAttribute('aria-expanded') !== 'true'));
+  addEventListener('keydown', e => { if (e.key === 'Escape') toggle(false); });
 
-  if ($('works')) {
-    const card = w => el('a', { href: `work.html?w=${encodeURIComponent(w.id)}` },
-      el('img', { src: w.cover, alt: w.alt || '', loading: 'lazy' }),
-      el('h3', { textContent: w.title }),
-      el('p', { textContent: [w.field, w.year].filter(Boolean).join(', ') }));
-    const show = field => $('works').replaceChildren(
-      ...WORKS.filter(w => !field || w.field === field).map(card));
-
-    if (WORKS.length) {
-      show('');
-      const fields = [...new Set(WORKS.map(w => w.field).filter(Boolean))];
-      if (fields.length > 1) for (const f of ['', ...fields]) {
-        const b = el('button', { type: 'button', textContent: f || 'הכול' });
-        b.setAttribute('aria-pressed', String(!f));
-        b.addEventListener('click', () => {
-          for (const x of $('filters').children) x.setAttribute('aria-pressed', String(x === b));
-          show(f);
-        });
-        $('filters').append(b);
-      }
-    } else {
-      $('works').className = '';
-      $('works').append(el('div', { className: 'empty' },
-        el('h3', { textContent: 'העבודות בדרך' }),
-        el('p', { textContent: 'כאן יוצגו העבודות, כל אחת עם תמונות, חומרים וסיפור קצר.' })));
-    }
-
-    if (SITE.bio) $('bio').textContent = SITE.bio; else $('bio').remove();
-    if (SITE.contact.length) {
-      $('contact-list').append(...SITE.contact.map(c =>
-        el('li', {}, el('a', { href: c.url, textContent: c.label }))));
-      $('contact-empty').remove();
-    } else $('contact-list').remove();
+  // Lightbox: opens the largest version of an image, with previous and next
+  const pics = [...document.querySelectorAll('.zoom img')];
+  if (pics.length) {
+    const box = document.createElement('dialog'), big = new Image();
+    box.setAttribute('aria-label', 'Image viewer');
+    let at = 0;
+    const show = i => {
+      at = (i + pics.length) % pics.length;
+      big.src = pics[at].currentSrc || pics[at].src;   // already loaded, shown until the full one arrives
+      big.alt = pics[at].alt;
+      const full = new Image(), wanted = at;
+      full.onload = () => { if (wanted === at) big.src = full.src; };
+      full.src = pics[at].dataset.full;
+      // Never drawn larger than the full file, whose width is in its name.
+      const wide = +(/-(\d+)\.webp$/.exec(pics[at].dataset.full) || [])[1] || pics[at].naturalWidth;
+      big.width = wide;
+      big.height = Math.round(wide * pics[at].naturalHeight / pics[at].naturalWidth);
+    };
+    const button = (cls, label, sign, act) => {
+      const b = Object.assign(document.createElement('button'), { type: 'button', className: cls, textContent: sign });
+      b.setAttribute('aria-label', label);
+      b.addEventListener('click', act);
+      return b;
+    };
+    box.append(big, button('close', 'Close', '×', () => box.close()));
+    if (pics.length > 1) box.append(
+      button('prev', 'Previous image', '‹', () => show(at - 1)),
+      button('next', 'Next image', '›', () => show(at + 1)));
+    box.addEventListener('click', e => { if (e.target === box) box.close(); });
+    box.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') show(at - 1);
+      if (e.key === 'ArrowRight') show(at + 1);
+    });
+    document.body.append(box);
+    pics.forEach((p, i) => p.closest('.zoom').addEventListener('click', () => { show(i); box.showModal(); }));
   }
 
-  if ($('work')) {
-    const w = WORKS.find(x => x.id === new URLSearchParams(location.search).get('w'));
-    if (!w) $('work').append(el('h1', { textContent: 'העבודה לא נמצאה' }));
-    else {
-      document.title = `${w.title} | Noa Feinstein`;
-      const pics = [{ src: w.cover, alt: w.alt }, ...(w.images || [])];
-      $('work').append(
-        el('h1', { textContent: w.title }),
-        el('p', { className: 'meta', textContent: [w.field, w.year, w.materials].filter(Boolean).join(', ') }),
-        w.text && el('p', { className: 'text', textContent: w.text }),
-        w.link && el('p', { className: 'text' }, el('a', { href: w.link, textContent: 'לצפייה בעבודה' })),
-        el('div', { className: 'gallery' }, ...pics.map(p => el('figure', {},
-          el('img', { src: p.src, alt: p.alt || '' }),
-          p.caption && el('figcaption', { textContent: p.caption })))));
-    }
-  }
+  // Contact form: needs the address of a form service in data-endpoint
+  const form = document.getElementById('contact');
+  if (form) form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const say = t => { form.querySelector('[role=status]').textContent = t; };
+    if (!form.dataset.endpoint) return say('This form is not connected yet, so your message was not sent.');
+    try {
+      const r = await fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      form.reset();
+      say('Thank you!');
+    } catch { say('Your message was not sent. Please try again.'); }
+  });
 }
