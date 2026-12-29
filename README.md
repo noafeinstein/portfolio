@@ -20,7 +20,7 @@
 - **עיצוב:** `css/style.css`
 - **תפריט בנייד, תצוגת תמונה מוגדלת וטופס:** `js/site.js`
 - **סרטונים:** `assets/video`
-- **טופס יצירת קשר:** `content/contact-form.html`. הוא ישלח הודעות רק אחרי שתוגדר בו כתובת של שירות טפסים ב-`data-endpoint`.
+- **טופס יצירת קשר:** `content/contact-form.html`. ההודעות נשלחות דרך Web3Forms, אחרי ששמים את מפתח הגישה הציבורי ב-`data-key` ומריצים את הבנייה.
 
 הגופנים Jost ו-Figtree הם תחליפים חופשיים ודומים ל-Futura PT ול-Proxima Nova שהיו באתר המקורי. הרישיונות נמצאים ב-`assets/fonts`.
 

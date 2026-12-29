@@ -45,17 +45,22 @@
     pics.forEach((p, i) => p.closest('.zoom').addEventListener('click', () => { show(i); box.showModal(); }));
   }
 
-  // Contact form: needs the address of a form service in data-endpoint
+  // Contact form, sent through Web3Forms. data-key is its public access key.
   const form = document.getElementById('contact');
   if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
     const say = t => { form.querySelector('[role=status]').textContent = t; };
-    if (!form.dataset.endpoint) return say('This form is not connected yet, so your message was not sent.');
+    if (!form.dataset.key) return say('This form is not connected yet, so your message was not sent.');
+    const data = new FormData(form), button = form.querySelector('button');
+    data.append('access_key', form.dataset.key);
+    data.append('subject', 'New message from the portfolio site');
+    button.disabled = true;
     try {
-      const r = await fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      if (!r.ok) throw new Error(r.status);
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      if (!r.ok || !(await r.json()).success) throw new Error(r.status);
       form.reset();
       say('Thank you!');
     } catch { say('Your message was not sent. Please try again.'); }
+    button.disabled = false;
   });
 }
