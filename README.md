@@ -31,4 +31,4 @@ The contact form sends messages through [Web3Forms](https://web3forms.com/). Its
 
 ## Credits
 
-The fonts are Jost and Figtree. Their licenses are in `assets/fonts`. Photographers, models and other collaborators are credited on the project pages.
+The fonts are Jost and Figtree. Their licenses are in `assets/fonts`.
